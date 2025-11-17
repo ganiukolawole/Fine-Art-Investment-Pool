@@ -1,0 +1,11 @@
+[project]
+name = "investment-pool"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.fine-art]
+path = "contracts/fine-art.clar"
+depends_on = []
